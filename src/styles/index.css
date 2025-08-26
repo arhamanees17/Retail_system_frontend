@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Shared styles */
+.card { @apply bg-white rounded-2xl shadow p-4; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 font-medium transition; }
+.btn-primary { @apply btn bg-primary text-white hover:brightness-110; }
+.btn-outline { @apply btn border border-slate-300 hover:bg-slate-100; }
+.input { @apply w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary; }
+.label { @apply text-sm text-slate-600; }
+.kpi { @apply card flex flex-col gap-1; }
