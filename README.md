@@ -42,3 +42,4 @@ npm run preview
 - `src/utils/storage.js` – localStorage helper
 
 > This app ships with demo data and no backend dependency; swap the demo logic with real API calls when backend is available.
+"# SAMA-Enterprise-RMS-Frontend" 
